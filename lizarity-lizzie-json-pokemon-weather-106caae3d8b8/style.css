@@ -1,0 +1,203 @@
+
+/* General body styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+:root {
+    --type-normal: #A8A77A;
+    --type-fire: #EE8130;
+    --type-water: #6390F0;
+    --type-electric: #F7D02C;
+    --type-grass: #7AC74C;
+    --type-ice: #96D9D6;
+    --type-fighting: #C22E28;
+    --type-poison: #A33EA1;
+    --type-ground: #E2BF65;
+    --type-flying: #A98FF3;
+    --type-psychic: #F95587;
+    --type-bug: #A6B91A;
+    --type-rock: #B6A136;
+    --type-ghost: #735797;
+    --type-dragon: #6F35FC;
+    --type-dark: #705746;
+    --type-steel: #B7B7CE;
+    --type-fairy: #D685AD;
+  }
+
+/* Card styling */
+body .card {
+    /* Rounded corners for the card */
+    border-radius: 36px; 
+    border: 15px solid #a2ead2;
+}
+
+/* Front section with image */
+#frontMan {
+    background-color: #d8f3e9;
+    border-radius: 20px;
+}
+
+/* Image styling inside #frontMan */
+#frontMan img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+.name-and-types {
+ 
+  display: flex;
+
+}
+
+/* Pokémon name styling */
+#pokemonName {
+ 
+
+  
+  
+
+    font-size: 1.8rem;
+    text-align: center; 
+    color: #333;
+    
+}
+
+
+/* Description styling */
+#description {
+    font-size: 1.3rem;
+}
+
+/* Weaknesses section */
+#weaknesses, #resistances  {
+    opacity: 10;
+    
+}
+
+
+/* Types section */
+#types {
+    opacity: 10;
+    width: 220px;
+    max-height: 50px;
+    
+}
+
+/* Type styling */
+.type {
+    padding: 5px 5px;
+    margin: 4px;
+    border: 2px solid var(--type-color);
+    border-radius: 30px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.1rem;
+    background-color: var(--type-color);
+    opacity: 0.9;
+    width: 135px;
+}
+
+.type-normal {
+  --type-color: var(--type-normal);
+}
+
+.type-fire {
+  --type-color: var(--type-fire);
+}
+
+.type-water {
+  --type-color: var(--type-water);
+}
+
+.type-electric {
+  --type-color: var(--type-electric);
+}
+
+.type-grass {
+  --type-color: var(--type-grass);
+}
+
+.type-ice {
+  --type-color: var(--type-ice);
+}
+
+.type-fighting {
+  --type-color: var(--type-fighting);
+  color: white;
+}
+
+.type-poison {
+  --type-color: var(--type-poison);
+  color: white;
+}
+
+.type-ground {
+  --type-color: var(--type-ground);
+}
+
+.type-flying {
+  --type-color: var(--type-flying);
+}
+
+.type-psychic {
+  --type-color: var(--type-psychic);
+}
+
+.type-bug {
+  --type-color: var(--type-bug);
+}
+
+.type-rock {
+  --type-color: var(--type-rock);
+}
+
+.type-ghost {
+  --type-color: var(--type-ghost);
+  color: white;
+}
+
+.type-dragon {
+  --type-color: var(--type-dragon);
+  color: white;
+}
+
+.type-dark {
+  --type-color: var(--type-dark);
+  color: white;
+}
+
+.type-steel {
+  --type-color: var(--type-steel);
+}
+
+.type-fairy {
+  --type-color: var(--type-fairy);
+}
+
+/* Evolution image styling */
+#evolutions img {
+    width: 100px;
+    object-fit: contain;
+    margin: 0 10px;
+    height: auto;
+    border-radius: 50%;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.evolution-container {
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    gap: 5px; 
+    white-space: nowrap;
+     
+}
+/* Arrow styling between evolutions */
+.evolution-arrow {
+    font-size: 2.5rem;
+    vertical-align: middle;
+    
+    color: #333; 
+}
